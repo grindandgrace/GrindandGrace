@@ -1,1 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grind&amp;Grace | Upcycling grounds. Uplifting women.</title>
+<meta name="description" content="Sulfate-free coffee soap made from upcycled local coffee grounds. 50% of net profits fight period poverty. Made in Coppell, TX.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
 
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a href="#top" class="logo">Grind&amp;Grace</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+    <ul class="links" id="links">
+      <li><a href="#mission">Our Mission</a></li>
+      <li><a href="#bar">The $5 Bar</a></li>
+      <li><a href="#process">How It's Made</a></li>
+      <li><a href="#impact">Impact Calculator</a></li>
+      <li><a href="#popups">IRL Pop-Ups</a></li>
+      <li><a href="#founders">Founders</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="btn dark sm" href="https://forms.gle/D1D2GbZzfEJMLRJU9" data-form target="_blank" rel="noopener">Order $5 Bar</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<!-- 2. HERO + COMMUNITY GOAL -->
+<section class="hero" id="home">
+  <canvas id="bubbles" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="badge">Handcrafted in Coppell, TX • Student-Run Small Business</span>
+      <h1>Upcycling grounds. Uplifting women.</h1>
+      <p class="sub">We turn discarded local coffee grounds into $5 sulfate-free soap bars, and we donate 50% of net profits to fight period poverty.</p>
+      <div class="row">
+        <a class="btn" href="https://forms.gle/D1D2GbZzfEJMLRJU9" data-form target="_blank" rel="noopener">Order via Google Form</a>
+        <a class="btn line" href="#impact">Calculate Your Impact</a>
+      </div>
+    </div>
+    <div class="showcase">
+      <span class="float">Only $5</span>
+      <!-- SWAP: replace the data-ph attribute with src="your-photo.jpg" -->
+      <img data-ph="Your coffee soap bar photo" alt="Grind&amp;Grace coffee soap bar">
+      <div class="cap"><span>Upcycled Coffee Bar</span><span class="price-pill">$5</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="goal rv" aria-label="Community milestone">
+      <div class="goal-top"><span id="goalTitle">Community goal</span><span id="goalPct"></span></div>
+      <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="goalTrack"><div class="fill" id="goalFill"></div></div>
+      <small id="goalNote"></small>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq" id="mq"><span>Upcycled coffee grounds</span><i></i><span>Period dignity</span><i></i><span>Three problems. One bar.</span><i></i></div></div>
+
+<!-- 3. THREE PROBLEMS, ONE BAR -->
+<section id="mission" class="bg1">
+  <div class="wrap">
+    <div class="head rv"><h2>Three Problems. One $5 Bar.</h2><p class="lead">Three connected problems in our own community, and one small purchase that helps with all of them.</p></div>
+    <div class="three">
+      <article class="prob p1 rv"><b>01</b><h3>Skin Health Inequity</h3><p>Low-income families are priced out of natural skincare and forced to buy cheap commercial synthetic detergent (SLS) bars that strip the skin barrier and aggravate dryness and eczema.</p></article>
+      <article class="prob p2 rv"><b>02</b><h3>Local Coffee Waste and Methane</h3><p>Cafés send thousands of pounds of spent coffee grounds to landfills, releasing methane that is about 28 times more potent than CO₂ over 100 years.</p></article>
+      <article class="prob p3 rv"><b>03</b><h3>Period Poverty</h3><p>High retail prices put pads and tampons out of reach. Roughly 1 in 4 U.S. teens have struggled to afford them, and many students and workers miss school or work as a result.</p></article>
+    </div>
+    <div class="flow rv" aria-label="Our circular solution">
+      <div class="step"><small>We rescue</small>Local Café Coffee Grounds</div><span class="arr" aria-hidden="true">→</span>
+      <div class="step"><small>We make</small>$5 SLS-Free Shea Butter Soap</div><span class="arr" aria-hidden="true">→</span>
+      <div class="step"><small>We give</small>50% Net Profit Funds Pads &amp; Tampons for Local Shelters &amp; underserved families</div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PRODUCT -->
+<section id="bar">
+  <div class="wrap prod">
+    <div class="rv"><img data-ph="Soap bar close-up" alt="Close-up of the Grind&amp;Grace coffee soap bar"></div>
+    <div class="rv">
+      <h2>Grind&amp;Grace Upcycled Coffee Bar</h2>
+      <div class="price">$5</div>
+      <div class="tbadges">
+        <div class="tb">SLS &amp; SLES-Free Soap Base</div>
+        <div class="tb">Made with Real Shea Butter</div>
+        <div class="tb">Scented with Pure Lavender Oil</div>
+        <div class="tb">Upcycled Local Coffee</div>
+      </div>
+      <!-- Ingredients are based on the products you buy. For a full label, copy the complete ingredient list from your soap base's packaging into the list below. -->
+      <div class="ing">
+        <h3>What's in every bar</h3>
+        <ul>
+          <li>Upcycled local coffee grounds <span>gentle exfoliation</span></li>
+          <li>Shea butter melt-and-pour soap base <span>SLS and SLES free cleansing base</span></li>
+          <li>Organic lavender essential oil <span>natural scent</span></li>
+        </ul>
+        <p class="ing-note">Contains lavender essential oil. Tell us about any skin allergies or sensitivities before you order.</p>
+      </div>
+      <a class="btn dark" href="https://forms.gle/D1D2GbZzfEJMLRJU9" data-form target="_blank" rel="noopener">Order Now ($5)</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT'S MADE -->
+<section id="process" class="bg1">
+  <div class="wrap">
+    <div class="head rv"><h2>How a bar gets made</h2><p class="lead">Six steps from a café's trash can to someone's shower shelf. Tap a step to explore.</p></div>
+    <div class="steps rv">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Steps"></div>
+      <div class="panel" id="panel" role="tabpanel" aria-live="polite">
+        <div class="pa" id="pa" aria-hidden="true"></div>
+        <div><h3 id="pt"></h3><p id="pd"></p>
+          <div class="pn"><button class="btn line sm" id="pPrev">Back</button><button class="btn dark sm" id="pNext">Next step</button><span id="pc"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CALCULATOR -->
+<section id="impact" class="bg2">
+  <div class="wrap">
+    <div class="head rv"><h2>Slide to Choose &amp; Watch the Impact Add Up</h2></div>
+    <div class="calc rv">
+      <div class="qty"><strong id="qty">5</strong><span id="qtyLabel">bars</span></div>
+      <input type="range" id="bars" min="1" max="20" value="5" aria-label="Number of bars">
+      <div class="ticks"><span>1 bar ($5)</span><span>10</span><span>20 bars ($100)</span></div>
+      <div class="stats" aria-live="polite">
+        <div class="stat st1"><strong id="sTotal"></strong><span>Order total</span></div>
+        <div class="stat st2"><strong id="sLbs"></strong><span>Coffee grounds saved</span></div>
+        <div class="stat st3"><strong id="sDon"></strong><span>Donated to period poverty (50% of net profit)</span></div>
+        <div class="stat st4"><strong id="sPads"></strong><span>Pads &amp; tampons funded</span></div>
+      </div>
+      <p id="shipNote" class="ship-note"></p>
+      <a class="btn dark" id="calcBtn" href="https://forms.gle/D1D2GbZzfEJMLRJU9" data-form target="_blank" rel="noopener">Order 5 Bars ($25) via Google Form</a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. POP-UPS -->
+<section id="popups">
+  <div class="wrap">
+    <div class="head rv"><h2>Upcoming IRL Pop-Ups</h2><p class="lead">Come say hi, smell the coffee, and pick up a bar in person around Coppell and DFW.</p></div>
+    <div class="events">
+      <!-- EDIT each card: status pill is "up" (Upcoming) or "soon" (Coming Soon) -->
+      <article class="ev rv"><span class="pill up">Upcoming</span><h3>[Event name]</h3><p><b>Date:</b> [Date]<br><b>Time:</b> [Time]<br><b>Location:</b> [Location, Coppell TX]</p></article>
+      <article class="ev rv"><span class="pill up">Upcoming</span><h3>[Event name]</h3><p><b>Date:</b> [Date]<br><b>Time:</b> [Time]<br><b>Location:</b> [Location, DFW]</p></article>
+      <article class="ev rv"><span class="pill soon">Coming Soon</span><h3>[Event name]</h3><p><b>Date:</b> To be announced<br><b>Time:</b> To be announced<br><b>Location:</b> To be announced</p></article>
+    </div>
+    <div class="callout rv"><h3>Want us at your  local market? Email us!</h3><a class="btn dark" href="mailto:grindandgracevm@gmail.com?subject=Pop-up%20request">Email Grind&amp;Grace</a></div>
+  </div>
+</section>
+
+<!-- 7. PARTNERS + GALLERY -->
+<section class="bg1">
+  <div class="wrap">
+    <div class="head rv"><h2>Community Partners </h2><p class="lead">None of this works without the people and places that back us.</p></div>
+    <div class="partners">
+      <article class="pc a rv"><h3>Café ground partners</h3><p>Local cafés that save their spent grounds for us.</p><ul><li>[Café partner name]</li><li>[Café partner name]</li></ul></article>
+      <article class="pc b rv"><h3>Donation partners</h3><p>Shelters and school pantries that receive pads and tampons.</p><ul><li>[Shelter or pantry name]</li><li>[Shelter or pantry name]</li></ul></article>
+    </div>
+    <div class="gallery">
+      <figure class="rv"><img data-ph="Soap making photo" alt="Making soap"><figcaption>Behind the scenes: mixing a batch</figcaption></figure>
+      <figure class="rv"><img data-ph="Grounds pickup photo" alt="Picking up coffee grounds"><figcaption>Picking up grounds from a café</figcaption></figure>
+      <figure class="rv"><img data-ph="Pad donation photo" alt="Donating pads and tampons"><figcaption>Delivering pads and tampons</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS & FEEDBACK -->
+<section id="reviews" class="bg2">
+  <div class="wrap">
+    <div class="head rv"><h2>Leave us a review</h2><p class="lead">Tried a bar? Tell us what you think. Your feedback helps two students keep getting better, and helps the next person decide.</p></div>
+    <div class="rev">
+      <div class="rlist rv" id="rlist"></div>
+      <form class="rform rv" id="rform" novalidate>
+        <h3>Share your feedback</h3>
+        <p class="rform-sub">It takes about a minute. We read every one.</p>
+        <label for="rname">Your name or first name</label>
+        <input type="text" id="rname" autocomplete="given-name">
+        <span class="lbl" id="rlabel">Your rating</span>
+        <div class="picker" id="picker" role="radiogroup" aria-labelledby="rlabel"></div>
+        <label for="rtext">What did you think?</label>
+        <textarea id="rtext" placeholder="Scent, texture, how your skin felt, anything we could improve"></textarea>
+        <label class="chk" for="rok"><input type="checkbox" id="rok"> It's okay to feature my review on the website</label>
+        <button class="btn dark" type="submit">Send my review</button>
+        <p class="msg" id="rmsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 8. FOUNDERS -->
+<section id="founders">
+  <article class="person rv">
+  <div class="av"><img src="vedaagrani.jpg" alt="Vedaagrani Nallanagula"></div>
+  <h3>Vedaagrani Nallanagula</h3>
+  <p class="role">Co-Founder</p>
+  <p>[Two sentences about Vedaagrani: what she handles at Grind&amp;Grace and why this cause matters to her.]</p>
+</article>
+<article class="person rv">
+  <div class="av"><img src="mihika.jpg" alt="Mihika Vijai"></div>
+  <h3>Mihika Vijai</h3>
+  <p class="role">Co-Founder</p>
+  <p>[Two sentences about Mihika: what she handles at Grind&amp;Grace and why this cause matters to her.]</p>
+</article>
+    <div class="journey rv"><h3>Our story</h3><p>Grind&amp;Grace is a small business run by two friends in Coppell, Texas. [Add how you got started, how you make each batch, and what you're working toward.]</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg2">
+  <div class="wrap">
+    <div class="head rv"><h2>Get in touch</h2><p class="lead">Questions, orders, or ideas? We're two students in Coppell and we answer every message ourselves.</p></div>
+    <div class="contact">
+      <div class="clist rv">
+        <div class="crow"><i aria-hidden="true">✉️</i><div><small>Email</small><a href="mailto:grindandgracevm@gmail.com" id="emailV">grindandgracevm@gmail.com</a></div><button class="copy" data-copy="emailV">Copy</button></div>
+        <div class="crow"><i aria-hidden="true">📸</i><div><small>Instagram</small><a href="https://www.instagram.com/grindandgracee/" target="_blank" rel="noopener">@grindandgracee</a></div></div>
+       
+        <div class="crow"><i aria-hidden="true">💸</i><div><small>Payment</small><span class="v">Zelle or cash, chosen on the order form</span></div></div>
+        <div class="crow"><i aria-hidden="true">📍</i><div><small>Getting your bar</small><span class="v">Coppell porch drop-off, pop-up pickup, or UPS shipping</span></div></div>
+        <div><a class="btn dark order-cta" href="https://forms.gle/D1D2GbZzfEJMLRJU9" data-form target="_blank" rel="noopener">Order a $5 Bar</a></div>
+      </div>
+      <aside class="team rv">
+        <h3>Want to work with us?</h3>
+        <p>We only work because the community helps. Pick what fits you.</p>
+        <a class="opt" href="mailto:grindandgracevm@gmail.com?subject=Cafe%20coffee%20grounds%20partnership"><b>Own or work at a café?</b>Give us your used grounds.</a>
+        <a class="opt" href="mailto:grindandgracevm@gmail.com?subject=Pop-up%20or%20bar%20sale"><b>School, club, or market?</b>Host a pop-up with us.</a>
+        <a class="opt" href="mailto:grindandgracevm@gmail.com?subject=Shelter%20or%20pantry%20partner"><b>Shelter or pantry?</b>Tell us what supplies you need.</a>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" class="logo">Grind&amp;Grace</a>
+    <p>Upcycling grounds. Uplifting women.</p>
+    <div class="fcols">
+      <div><h4>We accept</h4><div class="pays"><span>Zelle</span><span>Cash</span></div><p class="pay-note">Zelle is required for shipped orders. Cash works at pickup or drop-off. You choose on our checkout form.</p></div>
+      <div><h4>Say hello</h4><p><a href="mailto:grindandgracevm@gmail.com">grindandgracevm@gmail.com</a><br><a href="https://instagram.com/[yourhandle]" target="_blank" rel="noopener">Instagram</a> and <a href="https://tiktok.com/@[yourhandle]" target="_blank" rel="noopener">TikTok</a></p></div>
+      <div><a class="btn" href="https://forms.gle/D1D2GbZzfEJMLRJU9" data-form target="_blank" rel="noopener">Order a $5 Bar</a></div>
+    </div>
+    <p class="fine">Made by Vedaagrani Nallanagula and Mihika Vijai in Coppell, Texas.</p>
+  </div>
+</footer>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
