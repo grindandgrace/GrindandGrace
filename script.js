@@ -1,11 +1,11 @@
 /* ============ EDIT YOUR LIVE NUMBERS HERE ============ */
-const FORM_URL       = "https://forms.gle/D1D2GbZzfEJMLRJU9"; // paste your Google Form link here (or find/replace in the HTML)
-const BARS_SOLD      = 0;   // update as you sell bars
-const GOAL_BARS      = 100;  // community goal
-const PADS_PER_BAR   = 4;    // pads/tampons funded per bar
+const FORM_URL       = "https://forms.gle/D1D2GbZzfEJMLRJU9"; // paste your Google Form link here
+const BARS_SOLD      = 22;   // update as you sell bars
+const GOAL_BARS      = 100;  // community goal in bars
+const PADS_PER_BAR   = 10;   // pads funded per bar sold
 const PRICE          = 5;    // $ per bar
-const DONATE_PER_BAR = 1.75; // $ donated per bar
-const LBS_PER_BAR    = 0.25; // lbs of coffee grounds saved per bar
+const DONATE_PER_BAR = 1.83; // $ donated per bar (50% of net profits)
+const LBS_PER_BAR    = 0.1;  // lbs of coffee grounds saved per bar
 const CONTACT_EMAIL  = "grindandgracevm@gmail.com"; // reviews are sent here
 // Reviews to show on the site. Only add real reviews, with permission. Example:
 // { name: "Priya", stars: 5, text: "Smells amazing and leaves my skin soft." }
@@ -23,20 +23,24 @@ const REVIEWS = [];
 
   // community goal bar
   const pct = Math.min(100, Math.round(BARS_SOLD / GOAL_BARS * 100));
-  $('goalTitle').textContent = 'Goal: ' + GOAL_BARS + ' bars sold = ' + GOAL_BARS * PADS_PER_BAR + ' pads donated';
+  $('goalTitle').textContent = 'Goal: ' + GOAL_BARS + ' bars sold = ' + (GOAL_BARS * PADS_PER_BAR) + ' pads funded';
   $('goalPct').textContent = BARS_SOLD + ' of ' + GOAL_BARS + ' bars sold (' + pct + '%)';
-  $('goalNote').textContent = BARS_SOLD * PADS_PER_BAR + ' pads and tampons funded so far.';
+  $('goalNote').textContent = (BARS_SOLD * PADS_PER_BAR) + '+ pads funded so far ($' + (BARS_SOLD * DONATE_PER_BAR).toFixed(2) + ' donated at $1.83/bar).';
   $('goalTrack').setAttribute('aria-valuenow', pct);
   setTimeout(() => { $('goalFill').style.width = pct + '%'; }, 400);
 
   // calculator
-  const slider = $('bars'), n = x => String(+x.toFixed(2));
+  const slider = $('bars');
+  function formatLbs(q){
+    const val = +(q * LBS_PER_BAR).toFixed(1);
+    return '~' + val.toFixed(1) + ' ' + (val === 1 ? 'lb' : 'lbs');
+  }
   function calc(){
     const q = +slider.value, total = q * PRICE;
     $('qty').textContent = q;
     $('qtyLabel').textContent = q === 1 ? 'bar' : 'bars';
     $('sTotal').textContent = '$' + total;
-    $('sLbs').textContent = n(q * LBS_PER_BAR) + ' lbs';
+    $('sLbs').textContent = formatLbs(q);
     $('sDon').textContent = '$' + (q * DONATE_PER_BAR).toFixed(2);
     $('sPads').textContent = q * PADS_PER_BAR;
     $('calcBtn').textContent = 'Order ' + q + (q === 1 ? ' Bar ($' : ' Bars ($') + total + ') via Google Form';
@@ -52,7 +56,7 @@ const REVIEWS = [];
     ['🧴','Mix','The dried grounds are stirred into a melted shea butter soap base that is free of SLS and SLES, along with a little organic lavender essential oil. The grounds give each bar its gentle exfoliating texture.','var(--sage)'],
     ['🫙','Pour and set','We pour the mix into molds and let each bar set until it is firm. Everything is handmade in Texas, one small batch at a time.','var(--sky)'],
     ['📦','Wrap','Each bar is packaged by hand and labeled. For now we use plastic packaging to keep every bar clean and protected, and we are looking for better options as we grow.','var(--pink)'],
-    ['💗','Give back','50% of our net profits fund pads and tampons for local shelters and school pantries. That is how a $5 bar turns into something for someone who needs it.','var(--sage)']
+    ['💗','Give back','50% of net profits ($1.83/bar) — funding 10 pads per bar sold for local shelters and school pantries.','var(--sage)']
   ];
   const tabs = $('tabs'); let cur = 0;
   STEPS.forEach((st, i) => { const b = document.createElement('button'); b.className = 'tab'; b.setAttribute('role', 'tab'); b.innerHTML = '<b>' + (i + 1) + '</b>' + st[1]; b.addEventListener('click', () => step(i)); tabs.appendChild(b); });
